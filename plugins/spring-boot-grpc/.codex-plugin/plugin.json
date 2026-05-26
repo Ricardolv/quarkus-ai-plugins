@@ -1,0 +1,34 @@
+{
+  "name": "spring-boot-grpc",
+  "version": "1.0.0",
+  "description": "Expert guidance for building gRPC services with Spring Boot 4 using Spring gRPC.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "homepage": "https://github.com/Ricardolv/spring-ai-plugins",
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "spring-boot",
+    "grpc",
+    "protobuf",
+    "spring-grpc",
+    "streaming"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Spring Boot gRPC",
+    "shortDescription": "gRPC services with Spring Boot 4 and Spring gRPC.",
+    "longDescription": "Expert guidance for building gRPC services with Spring Boot 4 using Spring gRPC. Covers protobuf schema design and code generation, @GrpcService server implementation with all three transport types (Netty, Servlet, InProcess), gRPC client creation with @GrpcClient and stub variants, server and client interceptors, SSL/TLS security and Spring Security integration, unary and streaming RPCs, health checks and reflection, observability with Prometheus and tracing, and in-process testing.",
+    "developerName": "Ricardolv",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Ricardolv/spring-ai-plugins",
+    "defaultPrompt": [
+      "Create a gRPC service with Spring Boot 4 using Spring gRPC."
+    ]
+  }
+}
