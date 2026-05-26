@@ -1,0 +1,38 @@
+{
+  "name": "spring-boot-batch",
+  "version": "1.0.0",
+  "description": "Expert guidance for building batch processing applications with Spring Boot and Spring Batch.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "homepage": "https://github.com/Ricardolv/spring-ai-plugins",
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "spring-boot",
+    "spring-batch",
+    "batch-processing",
+    "etl",
+    "job",
+    "step",
+    "item-reader",
+    "item-writer",
+    "partitioning"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Spring Boot Batch",
+    "shortDescription": "Batch processing with Spring Batch 6.0.",
+    "longDescription": "Expert guidance for building batch processing applications with Spring Boot 4 using Spring Batch 6.0. Covers Job/Step configuration with chunk-oriented and tasklet-based processing, ItemReader/ItemProcessor/ItemWriter implementations (flat files, JSON, XML, database, JPA), skip/retry/commit interval policies, fault tolerance, restart, conditional and parallel step flows, multi-threaded steps, partitioning, remote chunking, Spring Batch Integration, Micrometer metrics and Java Flight Recorder observability, late binding with JobScope/StepScope, JobOperator/JobExplorer metadata access, common batch patterns (driving queries, input validation, large file handling), and testing with JobLauncherTestUtils and StepScopeTestExecutionListener.",
+    "developerName": "Ricardolv",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Ricardolv/spring-ai-plugins",
+    "defaultPrompt": [
+      "Build a batch processing application with Spring Boot 4 and Spring Batch 6.0."
+    ]
+  }
+}

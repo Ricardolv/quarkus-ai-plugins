@@ -1,0 +1,10 @@
+{
+  "name": "spring-boot-batch",
+  "version": "1.0.0",
+  "description": "Expert guidance for building batch processing applications with Spring Batch on Spring Boot. Covers Job/Step configuration, chunk-oriented and tasklet processing, item readers/writers (flat files, JSON, XML, database), partitioning, Spring Batch Integration, observability, and testing.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT"
+}
