@@ -1,0 +1,10 @@
+{
+  "name": "spring-boot-security",
+  "version": "1.0.0",
+  "description": "Expert guidance for securing Spring Boot applications with Spring Security. Covers SecurityFilterChain, authentication, authorization, OAuth2, JWT, CSRF, CORS, reactive security, and testing.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT"
+}
