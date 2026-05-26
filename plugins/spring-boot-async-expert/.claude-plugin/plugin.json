@@ -1,0 +1,10 @@
+{
+  "name": "spring-boot-async-expert",
+  "version": "1.0.0",
+  "description": "Spring Boot asynchronous processing best practices. Expert guidance for @Async, TaskExecutor, Spring for Apache Kafka, Spring for RabbitMQ, scheduled tasks with @Scheduled, and Spring Integration.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT"
+}
