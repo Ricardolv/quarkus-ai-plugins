@@ -1,0 +1,88 @@
+{
+  "name": "spring-ai-plugins",
+  "version": "1.0.0",
+  "description": "A collection of plugins for Spring Boot AI-assisted development",
+  "owner": {
+    "name": "Ricardolv"
+  },
+  "plugins": [
+    {
+      "name": "spring-boot-expert",
+      "source": "./plugins/spring-boot-expert",
+      "description": "Comprehensive Spring Boot backend development guidelines and best practices. Expert guidance for Spring Data JPA, Spring MVC, Spring Security, testing, and deployment.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-async-expert",
+      "source": "./plugins/spring-boot-async-expert",
+      "description": "Spring Boot asynchronous processing patterns. Expert guidance for @Async, Spring for Apache Kafka, Spring for RabbitMQ, @Scheduled tasks, and Spring Integration.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-reviewer",
+      "source": "./plugins/spring-boot-reviewer",
+      "description": "Reviews and refines Java/Spring Boot code for clarity, consistency, and maintainability while preserving all functionality. Proactive agent that applies Spring Boot best practices.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-modulith",
+      "source": "./plugins/spring-boot-modulith",
+      "description": "Modular application design with Spring Modulith 2.0. Covers module structure, event-driven communication, integration testing, Moments API, documentation generation, and production observability.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-grpc",
+      "source": "./plugins/spring-boot-grpc",
+      "description": "gRPC service development with Spring Boot 4 and Spring gRPC. Covers protobuf schemas, server/client implementation, interceptors, security, streaming, health checks, observability, and testing.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-graphql",
+      "source": "./plugins/spring-boot-graphql",
+      "description": "GraphQL API development with Spring Boot 4 and Spring for GraphQL. Covers schema design, annotated controllers, data integration, transports, security, client usage, testing, GraphiQL, and observability.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-graphql-dgs",
+      "source": "./plugins/spring-boot-graphql-dgs",
+      "description": "GraphQL API development with Netflix DGS Framework 5.x on Spring Boot 4. Covers annotation-based data fetchers (DgsQuery, DgsMutation, DgsData, DgsSubscription), code generation from schema, federation with @key and @DgsEntityFetcher, data loaders for N+1 batching, custom context, extended scalars, file uploads, testing with DgsQueryExecutor, error handling, and observability.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-mongodb",
+      "source": "./plugins/spring-boot-mongodb",
+      "description": "MongoDB data access with Spring Boot 4 and Spring Data MongoDB 5. Covers document mapping, repositories, query methods, aggregation framework, change streams, transactions, GridFS, auditing, and encryption.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-redis",
+      "source": "./plugins/spring-boot-redis",
+      "description": "Redis data access with Spring Boot 4 and Spring Data Redis 4. Covers RedisTemplate, repositories, Pub/Sub, streams, scripting, caching, Cluster, Sentinel, and observability.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-ai",
+      "source": "./plugins/spring-boot-ai",
+      "description": "AI integration with Spring AI 1.1.7 and Spring Boot 4. Covers ChatModel/ChatClient API, Tool Calling, RAG, Vector Stores, Advisors, MCP, and observability.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-statemachine",
+      "source": "./plugins/spring-boot-statemachine",
+      "description": "State machine application development with Spring Statemachine 4.0.x on Spring Boot 4. Covers flat, hierarchical, and orthogonal (region-based) state machines, @EnableStateMachine and @EnableStateMachineFactory, state/event enums, transitions (external/internal/local), guards (Guard interface, SpEL), actions (entry/exit/do), pseudo states (choice, junction, fork, join, history), triggers (event, timer), extended state, deferred events, persistence (JPA/Redis/MongoDB), distributed states with Zookeeper, security, interceptors, testing with StateMachineTestPlan, and monitoring with Actuator.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-security",
+      "source": "./plugins/spring-boot-security",
+      "description": "Application security with Spring Security 7.0 on Spring Boot 4. Covers SecurityFilterChain and HttpSecurity DSL, authentication architecture (form login, HTTP Basic, OAuth2, SAML2, passkeys, remember-me), password storage with PasswordEncoder, request-based and method-based authorization (@PreAuthorize, @PostAuthorize, @Secured, @RolesAllowed), OAuth2 Client and Resource Server (JWT, opaque tokens, DPoP, multitenancy), OAuth2 Authorization Server, CSRF, CORS, security HTTP headers, session management, reactive WebFlux security with SecurityWebFilterChain, testing with MockMvc and WebTestClient security annotations, and observability with Micrometer.",
+      "category": "development"
+    },
+    {
+      "name": "spring-boot-batch",
+      "source": "./plugins/spring-boot-batch",
+      "description": "Batch processing with Spring Batch 6.0 on Spring Boot 4. Covers Job/Step configuration with chunk-oriented and tasklet-based processing, ItemReader/ItemProcessor/ItemWriter implementations (flat files, CSV, JSON, XML, database, JPA), commit interval and transaction management, skip/retry fault tolerance, conditional and parallel step flows, multi-threaded steps, partitioning, remote chunking, late binding with JobScope/StepScope, Spring Batch Integration for event-driven launching and async processing, JobOperator and JobExplorer for job management, Micrometer metrics and Java Flight Recorder observability, common batch patterns (driving queries, validators, large files), and testing with JobLauncherTestUtils.",
+      "category": "development"
+    }
+  ]
+}

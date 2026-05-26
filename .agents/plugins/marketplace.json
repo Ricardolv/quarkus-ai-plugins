@@ -1,0 +1,188 @@
+{
+  "name": "spring-ai-plugins",
+  "interface": {
+    "displayName": "Spring AI Plugins"
+  },
+  "plugins": [
+    {
+      "name": "spring-boot-expert",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-expert"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-async-expert",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-async-expert"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-rest-expert",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-rest-expert"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-reviewer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-migration-expert",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-migration-expert"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-modulith",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-modulith"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-grpc",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-grpc"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-graphql",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-graphql"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-graphql-dgs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-graphql-dgs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-mongodb",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-mongodb"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-redis",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-redis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-statemachine",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-statemachine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-security",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-security"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "spring-boot-batch",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spring-boot-batch"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
