@@ -1,0 +1,35 @@
+{
+  "name": "spring-boot-statemachine",
+  "version": "1.0.0",
+  "description": "Expert guidance for building state machine applications with Spring Boot and Spring Statemachine.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "homepage": "https://github.com/Ricardolv/spring-ai-plugins",
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "spring-boot",
+    "statemachine",
+    "state-machine",
+    "workflow",
+    "fsm",
+    "finite-state-machine"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Spring Boot Statemachine",
+    "shortDescription": "State machine applications with Spring Statemachine.",
+    "longDescription": "Expert guidance for building state machine applications with Spring Boot 4 using Spring Statemachine 4.0.x. Covers flat, hierarchical, and orthogonal (region-based) state machines, @EnableStateMachine/@EnableStateMachineFactory, state/event enums, transitions (external/internal/local), guards (Guard interface, SpEL), actions (entry/exit/do), pseudo states (initial/end/choice/junction/fork/join/history/entry/exit), triggers (event, timer), extended state variables, deferred events, persistence (JPA/Redis/MongoDB), distributed state machines with Zookeeper, security integration, interceptors, context integration with @WithStateMachine, testing with StateMachineTestPlan, and monitoring with Spring Boot Actuator.",
+    "developerName": "Ricardolv",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Ricardolv/spring-ai-plugins",
+    "defaultPrompt": [
+      "Create a state machine application with Spring Boot 4 using Spring Statemachine."
+    ]
+  }
+}
