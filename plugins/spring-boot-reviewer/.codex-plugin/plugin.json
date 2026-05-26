@@ -1,0 +1,34 @@
+{
+  "name": "spring-boot-reviewer",
+  "version": "1.0.0",
+  "description": "Autonomous Java and Spring Boot code review agent for Codex.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "homepage": "https://github.com/Ricardolv/spring-ai-plugins",
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "spring-boot",
+    "code-review",
+    "java",
+    "agent"
+  ],
+  "interface": {
+    "displayName": "Spring Boot Reviewer",
+    "shortDescription": "An agent for Spring Boot code review.",
+    "longDescription": "Autonomous code review agent focused on Java and Spring Boot clarity, consistency, maintainability, and common JPA or MVC anti-patterns.",
+    "developerName": "Ricardolv",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Agent",
+      "Review"
+    ],
+    "websiteURL": "https://github.com/Ricardolv/spring-ai-plugins",
+    "defaultPrompt": [
+      "Review my recent Spring Boot changes for anti-patterns.",
+      "Check this JPA repository for performance regressions.",
+      "Refine this controller without changing behavior."
+    ]
+  }
+}
