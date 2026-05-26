@@ -1,0 +1,34 @@
+{
+  "name": "spring-boot-mongodb",
+  "version": "1.0.0",
+  "description": "Expert guidance for MongoDB data access with Spring Boot 4 and Spring Data MongoDB.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "homepage": "https://github.com/Ricardolv/spring-ai-plugins",
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "spring-boot",
+    "mongodb",
+    "spring-data",
+    "nosql",
+    "database"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Spring Boot MongoDB",
+    "shortDescription": "MongoDB data access with Spring Boot 4 and Spring Data MongoDB.",
+    "longDescription": "Expert guidance for MongoDB data access with Spring Boot 4 using Spring Data MongoDB 5.0. Covers document mapping with @Document and annotations, MongoRepository and ReactiveMongoRepository patterns, derived query methods, @Query and @Aggregation annotations, MongoTemplate and FluentMongoOperations API, Aggregation Framework with typed pipeline stages, change streams, transactions, GridFS, auditing, lifecycle events, encryption, vector search, optimistic locking, geo-spatial queries, Query by Example, projections, reactive MongoDB support, and observability with Micrometer.",
+    "developerName": "Ricardolv",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Ricardolv/spring-ai-plugins",
+    "defaultPrompt": [
+      "Create a MongoDB data access layer with Spring Boot 4 using Spring Data MongoDB."
+    ]
+  }
+}
