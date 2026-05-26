@@ -1,0 +1,35 @@
+{
+  "name": "spring-boot-rest-expert",
+  "version": "1.0.0",
+  "description": "Expert guidance for Spring MVC REST API controllers and HTTP clients in Spring Boot 4 in Codex.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "homepage": "https://github.com/Ricardolv/spring-ai-plugins",
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "spring-mvc",
+    "rest",
+    "api",
+    "spring-boot"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Spring Boot REST Expert",
+    "shortDescription": "Spring MVC REST API guidance for Spring Boot 4.",
+    "longDescription": "Helps design and implement REST APIs with Spring MVC: controller patterns, request lifecycle, exception handling, API versioning (Spring Boot 4), RestClient, HTTP Service Clients, validation, and HATEOAS.",
+    "developerName": "Ricardolv",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Ricardolv/spring-ai-plugins",
+    "defaultPrompt": [
+      "Should this be @RestController or @Controller?",
+      "How to handle validation errors in Spring MVC?",
+      "Implement API versioning with Spring Boot 4."
+    ]
+  }
+}
