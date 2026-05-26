@@ -1,0 +1,10 @@
+{
+  "name": "spring-boot-redis",
+  "version": "1.0.0",
+  "description": "Expert guidance for Redis data access with Spring Boot 4 and Spring Data Redis. Covers RedisTemplate, repositories, Pub/Sub, streams, scripting, caching, Cluster, Sentinel, and observability.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT"
+}
