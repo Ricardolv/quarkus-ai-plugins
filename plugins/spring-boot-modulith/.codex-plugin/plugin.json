@@ -1,0 +1,34 @@
+{
+  "name": "spring-boot-modulith",
+  "version": "1.0.0",
+  "description": "Modular application design with Spring Modulith 2.0.",
+  "author": {
+    "name": "Ricardolv"
+  },
+  "homepage": "https://github.com/Ricardolv/spring-ai-plugins",
+  "repository": "https://github.com/Ricardolv/spring-ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "spring-modulith",
+    "spring-boot",
+    "modularity",
+    "domain-driven-design",
+    "application-events"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Spring Boot Modulith",
+    "shortDescription": "Modular Spring Boot applications with Spring Modulith.",
+    "longDescription": "Expert guidance for building modular, domain-driven Spring Boot applications using Spring Modulith 2.0. Covers application module fundamentals, structural verification, event-driven inter-module communication (Event Publication Registry, externalization to Kafka/AMQP/JMS), integration testing (Scenario API, @ApplicationModuleTest), Moments Passage of Time Events, C4/UML documentation generation, runtime support (ApplicationModuleInitializer, module-aware Flyway migrations), and production-ready features (Actuator endpoint, Micrometer observability).",
+    "developerName": "Ricardolv",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Ricardolv/spring-ai-plugins",
+    "defaultPrompt": [
+      "Structure this Spring Boot application into logical modules using Spring Modulith."
+    ]
+  }
+}
