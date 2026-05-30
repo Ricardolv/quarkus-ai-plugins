@@ -1,0 +1,44 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Core",
+      "description": "Spring Boot fundamentals, REST APIs, and asynchronous processing.",
+      "skills": [
+        "spring-boot-expert",
+        "spring-boot-rest-expert",
+        "spring-boot-async-expert"
+      ]
+    },
+    {
+      "title": "Data & Persistence",
+      "description": "Database migrations, MongoDB, and Redis data access.",
+      "skills": [
+        "spring-boot-migration-expert",
+        "spring-boot-mongodb",
+        "spring-boot-redis"
+      ]
+    },
+    {
+      "title": "APIs & Integration",
+      "description": "gRPC, GraphQL, and DGS framework patterns.",
+      "skills": [
+        "spring-boot-grpc",
+        "spring-boot-graphql",
+        "spring-boot-graphql-dgs"
+      ]
+    },
+    {
+      "title": "Architecture & Platform",
+      "description": "Modular design, security, batch processing, state machines, and AI integration.",
+      "skills": [
+        "spring-boot-modulith",
+        "spring-boot-security",
+        "spring-boot-batch",
+        "spring-boot-statemachine",
+        "spring-boot-ai"
+      ]
+    }
+  ]
+}
