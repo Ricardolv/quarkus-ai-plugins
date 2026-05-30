@@ -1,5 +1,7 @@
 # Spring AI Plugins
 
+[![skills.sh](https://skills.sh/b/Ricardolv/spring-ai-plugins)](https://skills.sh/Ricardolv/spring-ai-plugins)
+
 A collection of skills and agents for AI coding agents specialized in Spring Boot backend development.
 
 ## Available Skills & Agents
@@ -354,6 +356,28 @@ Autonomous code review agent that refines Java/Spring Boot code for clarity, con
 - Test structure and coverage patterns
 
 ## Installation
+
+### Skills CLI (Cursor, Claude Code, Codex, and more)
+
+Install skills from [skills.sh](https://skills.sh/) using the open agent skills CLI:
+
+```bash
+# Install all skills
+npx skills add Ricardolv/spring-ai-plugins --all
+
+# Install a specific skill
+npx skills add Ricardolv/spring-ai-plugins --skill spring-boot-expert
+
+# List available skills without installing
+npx skills add Ricardolv/spring-ai-plugins --list
+```
+
+Install globally or for specific agents:
+
+```bash
+npx skills add Ricardolv/spring-ai-plugins --skill spring-boot-ai --agent cursor -g
+npx skills add Ricardolv/spring-ai-plugins --skill spring-boot-modulith --agent claude-code cursor
+```
 
 ### Opencode
 
