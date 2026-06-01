@@ -1,14 +1,14 @@
 {
-  "name": "spring-ai-plugins",
+  "name": "quarkus-ai-plugins",
   "interface": {
-    "displayName": "Spring AI Plugins"
+    "displayName": "Quarkus AI Plugins"
   },
   "plugins": [
     {
-      "name": "spring-boot-expert",
+      "name": "quarkus-expert",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-expert"
+        "path": "./plugins/quarkus-expert"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -17,10 +17,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-async-expert",
+      "name": "quarkus-rest",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-async-expert"
+        "path": "./plugins/quarkus-rest"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -29,10 +29,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-rest-expert",
+      "name": "quarkus-messaging",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-rest-expert"
+        "path": "./plugins/quarkus-messaging"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -41,10 +41,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-reviewer",
+      "name": "quarkus-batch",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-reviewer"
+        "path": "./plugins/quarkus-batch"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -53,10 +53,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-migration-expert",
+      "name": "quarkus-graphql",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-migration-expert"
+        "path": "./plugins/quarkus-graphql"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -65,10 +65,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-modulith",
+      "name": "quarkus-grpc",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-modulith"
+        "path": "./plugins/quarkus-grpc"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -77,10 +77,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-grpc",
+      "name": "quarkus-mongodb",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-grpc"
+        "path": "./plugins/quarkus-mongodb"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -89,10 +89,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-graphql",
+      "name": "quarkus-redis",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-graphql"
+        "path": "./plugins/quarkus-redis"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -101,10 +101,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-graphql-dgs",
+      "name": "quarkus-security",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-graphql-dgs"
+        "path": "./plugins/quarkus-security"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -113,10 +113,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-mongodb",
+      "name": "quarkus-ai",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-mongodb"
+        "path": "./plugins/quarkus-ai"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -125,10 +125,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-redis",
+      "name": "quarkus-statemachine",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-redis"
+        "path": "./plugins/quarkus-statemachine"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -137,10 +137,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-ai",
+      "name": "quarkus-modulith",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-ai"
+        "path": "./plugins/quarkus-modulith"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -149,34 +149,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "spring-boot-statemachine",
+      "name": "quarkus-migration",
       "source": {
         "source": "local",
-        "path": "./plugins/spring-boot-statemachine"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Developer Tools"
-    },
-    {
-      "name": "spring-boot-security",
-      "source": {
-        "source": "local",
-        "path": "./plugins/spring-boot-security"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Developer Tools"
-    },
-    {
-      "name": "spring-boot-batch",
-      "source": {
-        "source": "local",
-        "path": "./plugins/spring-boot-batch"
+        "path": "./plugins/quarkus-migration"
       },
       "policy": {
         "installation": "AVAILABLE",

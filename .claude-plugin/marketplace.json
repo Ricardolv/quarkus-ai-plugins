@@ -1,87 +1,87 @@
 {
-  "name": "spring-ai-plugins",
+  "name": "quarkus-ai-plugins",
   "version": "1.0.0",
-  "description": "A collection of plugins for Spring Boot AI-assisted development",
+  "description": "A collection of plugins for Quarkus AI-assisted development",
   "owner": {
     "name": "Ricardolv"
   },
   "plugins": [
     {
-      "name": "spring-boot-expert",
-      "source": "./plugins/spring-boot-expert",
-      "description": "Comprehensive Spring Boot backend development guidelines and best practices. Expert guidance for Spring Data JPA, Spring MVC, Spring Security, testing, and deployment.",
+      "name": "quarkus-expert",
+      "source": "./plugins/quarkus-expert",
+      "description": "General Quarkus 3.x expertise: CDI Arc, configuration, Dev Services, native builds, testing, and cross-cutting best practices.",
       "category": "development"
     },
     {
-      "name": "spring-boot-async-expert",
-      "source": "./plugins/spring-boot-async-expert",
-      "description": "Spring Boot asynchronous processing patterns. Expert guidance for @Async, Spring for Apache Kafka, Spring for RabbitMQ, @Scheduled tasks, and Spring Integration.",
+      "name": "quarkus-rest",
+      "source": "./plugins/quarkus-rest",
+      "description": "REST API development with Quarkus REST (RESTEasy Reactive): JAX-RS resources, reactive Uni/Multi, exception mappers, filters, REST Client Reactive, validation, and OpenAPI.",
       "category": "development"
     },
     {
-      "name": "spring-boot-reviewer",
-      "source": "./plugins/spring-boot-reviewer",
-      "description": "Reviews and refines Java/Spring Boot code for clarity, consistency, and maintainability while preserving all functionality. Proactive agent that applies Spring Boot best practices.",
+      "name": "quarkus-messaging",
+      "source": "./plugins/quarkus-messaging",
+      "description": "Messaging with SmallRye Reactive Messaging on Quarkus: Kafka/AMQP, @Incoming/@Outgoing pipelines, failure strategies, DLQ patterns, and observability.",
       "category": "development"
     },
     {
-      "name": "spring-boot-modulith",
-      "source": "./plugins/spring-boot-modulith",
-      "description": "Modular application design with Spring Modulith 2.0. Covers module structure, event-driven communication, integration testing, Moments API, documentation generation, and production observability.",
+      "name": "quarkus-batch",
+      "source": "./plugins/quarkus-batch",
+      "description": "Batch processing with Jakarta Batch on Quarkus: jobs/steps, chunk vs batchlet, partitioning, JobOperator usage, scheduling patterns, and testing.",
       "category": "development"
     },
     {
-      "name": "spring-boot-grpc",
-      "source": "./plugins/spring-boot-grpc",
-      "description": "gRPC service development with Spring Boot 4 and Spring gRPC. Covers protobuf schemas, server/client implementation, interceptors, security, streaming, health checks, observability, and testing.",
+      "name": "quarkus-graphql",
+      "source": "./plugins/quarkus-graphql",
+      "description": "GraphQL APIs with SmallRye GraphQL on Quarkus: queries, mutations, subscriptions, N+1 prevention, error handling, client patterns, and testing.",
       "category": "development"
     },
     {
-      "name": "spring-boot-graphql",
-      "source": "./plugins/spring-boot-graphql",
-      "description": "GraphQL API development with Spring Boot 4 and Spring for GraphQL. Covers schema design, annotated controllers, data integration, transports, security, client usage, testing, GraphiQL, and observability.",
+      "name": "quarkus-grpc",
+      "source": "./plugins/quarkus-grpc",
+      "description": "gRPC development with Quarkus: protobuf generation, @GrpcService server, @GrpcClient usage, streaming RPCs, interceptors, TLS/mTLS, health/reflection, observability, and testing.",
       "category": "development"
     },
     {
-      "name": "spring-boot-graphql-dgs",
-      "source": "./plugins/spring-boot-graphql-dgs",
-      "description": "GraphQL API development with Netflix DGS Framework 5.x on Spring Boot 4. Covers annotation-based data fetchers (DgsQuery, DgsMutation, DgsData, DgsSubscription), code generation from schema, federation with @key and @DgsEntityFetcher, data loaders for N+1 batching, custom context, extended scalars, file uploads, testing with DgsQueryExecutor, error handling, and observability.",
+      "name": "quarkus-mongodb",
+      "source": "./plugins/quarkus-mongodb",
+      "description": "MongoDB access on Quarkus with Panache: entity vs repository style, reactive APIs, aggregations, MongoClient usage, Dev Services, and testing patterns.",
       "category": "development"
     },
     {
-      "name": "spring-boot-mongodb",
-      "source": "./plugins/spring-boot-mongodb",
-      "description": "MongoDB data access with Spring Boot 4 and Spring Data MongoDB 5. Covers document mapping, repositories, query methods, aggregation framework, change streams, transactions, GridFS, auditing, and encryption.",
+      "name": "quarkus-redis",
+      "source": "./plugins/quarkus-redis",
+      "description": "Redis on Quarkus: RedisDataSource and reactive APIs, Pub/Sub, Streams, caching patterns, Dev Services, and production configuration.",
       "category": "development"
     },
     {
-      "name": "spring-boot-redis",
-      "source": "./plugins/spring-boot-redis",
-      "description": "Redis data access with Spring Boot 4 and Spring Data Redis 4. Covers RedisTemplate, repositories, Pub/Sub, streams, scripting, caching, Cluster, Sentinel, and observability.",
+      "name": "quarkus-security",
+      "source": "./plugins/quarkus-security",
+      "description": "Securing Quarkus apps with OIDC/JWT, @RolesAllowed/@PermissionsAllowed, deny-by-default for JAX-RS endpoints, identity augmentation, and security testing.",
       "category": "development"
     },
     {
-      "name": "spring-boot-ai",
-      "source": "./plugins/spring-boot-ai",
-      "description": "AI integration with Spring AI 1.1.7 and Spring Boot 4. Covers ChatModel/ChatClient API, Tool Calling, RAG, Vector Stores, Advisors, MCP, and observability.",
+      "name": "quarkus-ai",
+      "source": "./plugins/quarkus-ai",
+      "description": "AI integration on Quarkus with LangChain4j: @RegisterAiService, multi-model setup, tool calling, RAG/vector stores, chat memory, and observability.",
       "category": "development"
     },
     {
-      "name": "spring-boot-statemachine",
-      "source": "./plugins/spring-boot-statemachine",
-      "description": "State machine application development with Spring Statemachine 4.0.x on Spring Boot 4. Covers flat, hierarchical, and orthogonal (region-based) state machines, @EnableStateMachine and @EnableStateMachineFactory, state/event enums, transitions (external/internal/local), guards (Guard interface, SpEL), actions (entry/exit/do), pseudo states (choice, junction, fork, join, history), triggers (event, timer), extended state, deferred events, persistence (JPA/Redis/MongoDB), distributed states with Zookeeper, security, interceptors, testing with StateMachineTestPlan, and monitoring with Actuator.",
+      "name": "quarkus-statemachine",
+      "source": "./plugins/quarkus-statemachine",
+      "description": "Workflow/state machine patterns for Quarkus: stateful CDI beans, event-driven transitions, and Temporal/Conductor integration guidance.",
       "category": "development"
     },
     {
-      "name": "spring-boot-security",
-      "source": "./plugins/spring-boot-security",
-      "description": "Application security with Spring Security 7.0 on Spring Boot 4. Covers SecurityFilterChain and HttpSecurity DSL, authentication architecture (form login, HTTP Basic, OAuth2, SAML2, passkeys, remember-me), password storage with PasswordEncoder, request-based and method-based authorization (@PreAuthorize, @PostAuthorize, @Secured, @RolesAllowed), OAuth2 Client and Resource Server (JWT, opaque tokens, DPoP, multitenancy), OAuth2 Authorization Server, CSRF, CORS, security HTTP headers, session management, reactive WebFlux security with SecurityWebFilterChain, testing with MockMvc and WebTestClient security annotations, and observability with Micrometer.",
+      "name": "quarkus-modulith",
+      "source": "./plugins/quarkus-modulith",
+      "description": "Modular Quarkus architecture: multi-module project layout, CDI boundaries, decoupling via Event Bus, Dev Services per module, and module testing strategies.",
       "category": "development"
     },
     {
-      "name": "spring-boot-batch",
-      "source": "./plugins/spring-boot-batch",
-      "description": "Batch processing with Spring Batch 6.0 on Spring Boot 4. Covers Job/Step configuration with chunk-oriented and tasklet-based processing, ItemReader/ItemProcessor/ItemWriter implementations (flat files, CSV, JSON, XML, database, JPA), commit interval and transaction management, skip/retry fault tolerance, conditional and parallel step flows, multi-threaded steps, partitioning, remote chunking, late binding with JobScope/StepScope, Spring Batch Integration for event-driven launching and async processing, JobOperator and JobExplorer for job management, Micrometer metrics and Java Flight Recorder observability, common batch patterns (driving queries, validators, large files), and testing with JobLauncherTestUtils.",
+      "name": "quarkus-migration",
+      "source": "./plugins/quarkus-migration",
+      "description": "Guidance for migrating Spring Boot applications to Quarkus: dependency swap, annotation mapping, config migration, Panache migration, security migration, and testing migration.",
       "category": "development"
     }
   ]

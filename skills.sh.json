@@ -4,40 +4,39 @@
   "groupings": [
     {
       "title": "Core",
-      "description": "Spring Boot fundamentals, REST APIs, and asynchronous processing.",
+      "description": "Quarkus fundamentals, REST APIs, and reactive messaging.",
       "skills": [
-        "spring-boot-expert",
-        "spring-boot-rest-expert",
-        "spring-boot-async-expert"
+        "quarkus-expert",
+        "quarkus-rest",
+        "quarkus-messaging"
       ]
     },
     {
       "title": "Data & Persistence",
-      "description": "Database migrations, MongoDB, and Redis data access.",
+      "description": "Batch processing and data access patterns for Quarkus.",
       "skills": [
-        "spring-boot-migration-expert",
-        "spring-boot-mongodb",
-        "spring-boot-redis"
+        "quarkus-batch",
+        "quarkus-mongodb",
+        "quarkus-redis"
       ]
     },
     {
       "title": "APIs & Integration",
-      "description": "gRPC, GraphQL, and DGS framework patterns.",
+      "description": "gRPC, GraphQL, and AI integration on Quarkus.",
       "skills": [
-        "spring-boot-grpc",
-        "spring-boot-graphql",
-        "spring-boot-graphql-dgs"
+        "quarkus-grpc",
+        "quarkus-graphql",
+        "quarkus-ai"
       ]
     },
     {
       "title": "Architecture & Platform",
-      "description": "Modular design, security, batch processing, state machines, and AI integration.",
+      "description": "Security, modular architecture, workflows, and migration guidance.",
       "skills": [
-        "spring-boot-modulith",
-        "spring-boot-security",
-        "spring-boot-batch",
-        "spring-boot-statemachine",
-        "spring-boot-ai"
+        "quarkus-security",
+        "quarkus-modulith",
+        "quarkus-statemachine",
+        "quarkus-migration"
       ]
     }
   ]
